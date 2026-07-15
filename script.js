@@ -1,0 +1,2 @@
+let i=1;function nextPic(){i++;if(i<=3){document.getElementById('pic').src='images/'+i+'.jpg';}
+else{document.getElementById('pic').src='images/2.jpg';try{document.getElementById('boom').play()}catch(e){} alert('PLEASE FORGIVE ME 😭❤️');}}
